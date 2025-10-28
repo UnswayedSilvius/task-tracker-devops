@@ -9,8 +9,16 @@ instance/
 frontend/node_modules/
 frontend/build/
 
-# Environment
+# Environment / Secrets
 .env
+*.env
+
+# Docker
+*.log
+__pycache__/
+*.pid
+pgdata/
 
 # System
 .DS_Store
+Thumbs.db
